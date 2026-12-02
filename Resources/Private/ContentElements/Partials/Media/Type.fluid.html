@@ -1,0 +1,41 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+
+<f:comment>
+    Overrides the fluid_styled_content partial of the same name.
+    Own templates (Content Blocks) pass the file as "asset" and get the Bootstrap
+    partials (BsVideo, BsAudio, Image). fluid_styled_content passes it as "file":
+    video and audio then use its own partials Media/Type/Video and Media/Type/Audio,
+    which stay unchanged.
+</f:comment>
+<f:variable name="item" value="{f:if(condition: asset, then: asset, else: file)}" />
+<f:switch expression="{item.type}">
+    <f:case value="3">
+        <f:if condition="{asset}">
+            <f:then>
+                <f:render partial="Media/Type/BsAudio"
+                    arguments="{asset: asset, dimensions: dimensions, data: data, settings: settings, layout: layout}" />
+            </f:then>
+            <f:else>
+                <f:render partial="Media/Type/Audio"
+                    arguments="{file: file, dimensions: dimensions, data: data, settings: settings}" />
+            </f:else>
+        </f:if>
+    </f:case>
+    <f:case value="4">
+        <f:if condition="{asset}">
+            <f:then>
+                <f:render partial="Media/Type/BsVideo"
+                    arguments="{asset: asset, dimensions: dimensions, data: data, settings: settings, layout: layout}" />
+            </f:then>
+            <f:else>
+                <f:render partial="Media/Type/Video"
+                    arguments="{file: file, dimensions: dimensions, data: data, settings: settings}" />
+            </f:else>
+        </f:if>
+    </f:case>
+    <f:defaultCase>
+        <f:render partial="Media/Type/Image"
+            arguments="{asset: item, dimensions: dimensions, data: data, settings: settings, layout: layout}" />
+    </f:defaultCase>
+</f:switch>
+</html>
