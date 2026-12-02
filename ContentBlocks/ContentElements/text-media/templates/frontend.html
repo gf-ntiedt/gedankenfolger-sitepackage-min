@@ -12,7 +12,7 @@
 
         <f:render partial="Header/All" arguments="{_all}" />
 
-        <f:variable name="grid" value="{data.gedankenfolger_grid -> f:split(separator:'_')}" />
+        <f:variable name="grid" value="{f:if(condition: data.gedankenfolger_grid, then: data.gedankenfolger_grid, else: '16_8') -> f:split(separator: '_')}" />
 
         <f:switch expression="{data.imageorient}">
             <f:case value="2">
