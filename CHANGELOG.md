@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file.
 
+## [14.2.0] - 2026-12-02
+
+### Added
+
+- **media:** Add Media/Type partial with Bootstrap video and audio for content blocks (0e2c90d)
+
+
+### Fixed
+
+- **header:** Render subheader and date partials only when the element has those fields (6fd2d72)
+
+- **text-media:** Fall back to the 16/8 grid when no grid value is stored (63b84a3)
+
+- **text-media:** Render text and media for every image orientation (3e01f1d)
+
+
 ## [14.1.4] - 2026-10-13
 
 ### Fixed
