@@ -9,14 +9,18 @@
                 positionClass: '{f:if(condition: data.header_position, then: \'ce-headline-{data.header_position}\')}',
                 link: data.header_link,
                 default: settings.defaultHeaderType}" />
-            <f:render partial="Header/SubHeader" arguments="{
-                subheader: data.subheader,
-                layout: data.header_layout,
-                positionClass: '{f:if(condition: data.header_position, then: \'ce-headline-{data.header_position}\')}',
-                default: settings.defaultHeaderType}" />
-            <f:render partial="Header/Date" arguments="{
-                date: data.date,
-                positionClass: '{f:if(condition: data.header_position, then: \'ce-headline-{data.header_position}\')}'}" />
+            <f:if condition="{data.subheader}">
+                <f:render partial="Header/SubHeader" arguments="{
+                    subheader: data.subheader,
+                    layout: data.header_layout,
+                    positionClass: '{f:if(condition: data.header_position, then: \'ce-headline-{data.header_position}\')}',
+                    default: settings.defaultHeaderType}" />
+            </f:if>
+            <f:if condition="{data.date}">
+                <f:render partial="Header/Date" arguments="{
+                    date: data.date,
+                    positionClass: '{f:if(condition: data.header_position, then: \'ce-headline-{data.header_position}\')}'}" />
+            </f:if>
         </header>
     </f:if>
 </f:if>
