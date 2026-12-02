@@ -43,6 +43,10 @@
                     </div>
                 </div>
             </f:case>
+            <f:defaultCase>
+                <f:format.html>{data.bodytext}</f:format.html>
+                <f:render partial="Media/Media" arguments="{_all}" />
+            </f:defaultCase>
         </f:switch>
         <f:if condition="{data.header_link.url}">
             <f:link.typolink parameter="{data.header_link.url}" target="{data.header_link.target}" title="{data.header_link.title}" class="btn btn-primary">
