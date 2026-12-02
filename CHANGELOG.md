@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [13.6.5] - 2026-12-02
+
+### Fixed
+
+- **text-media:** Fall back to the 16/8 grid when no grid value is stored (7857b35)
+
+- **text-media:** Render text and media for every image orientation (93a545c)
+
+
 ## [13.6.4] - 2026-10-13
 
 ### Fixed
