@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [14.2.1] - 2026-12-07
+
+### Fixed
+
+- **text:** Show the more link only when the header link has a URL (e3df10b)
+
+
 ## [14.2.0] - 2026-12-02
 
 ### Added
