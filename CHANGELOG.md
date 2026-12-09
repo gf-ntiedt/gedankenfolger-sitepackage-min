@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [13.6.7] - 2026-12-09
+
+### Fixed
+
+- **tsconfig:** Name the two largest space-after steps mb-6 and mb-7 instead of mt-6 and mt-7 (c3eacd0)
+
+
 ## [13.6.6] - 2026-12-09
 
 ### Fixed
