@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [13.6.6] - 2026-12-09
+
+### Fixed
+
+- **text:** Render the header link button only when a link URL is set (a6ce860)
+
+
 ## [13.6.5] - 2026-12-02
 
 ### Fixed
